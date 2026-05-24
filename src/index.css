@@ -1,0 +1,64 @@
+@import "tailwindcss";
+:root {
+  --gray-950: hsl(0, 0%, 17%);
+  --gray-400: hsl(0, 0%, 58%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Rubik', sans-serif;
+}
+
+body {
+  font-size: 18px;
+  overflow-x: hidden;
+  background: white;
+
+ 
+}
+h1 {
+  color: white;
+  margin-top: 30px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  font-size: 30px;
+}
+h4 {
+  color: var(--gray-400);
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+p {
+  font-weight: 500;
+  font-size: 26px;
+  color: black;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+
+  height: 320px;
+
+  background: url("/images/pattern-bg-desktop.png")
+    no-repeat center;
+
+  background-size: cover;
+}
+.map {
+   height: 70vh;
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .hero {
+    background: url("/images/pattern-bg-mobile.png")
+      no-repeat center;
+
+    background-size: cover;
+  }
+}

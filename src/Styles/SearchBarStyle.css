@@ -1,0 +1,47 @@
+header {
+
+  height: 280px;
+  padding-top: 30px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+input {
+  
+  max-width: 200%;
+
+  padding: 12px 22px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  border-radius: 15px 0 0 15px;
+  background-color: white;
+  color: hsl(0, 0%, 17%);
+}
+
+input::placeholder {
+  color: hsl(0, 0%, 59%);
+}
+
+button {
+  background-color: black;
+  border: none;
+  padding: 18px 22px;
+  border-radius: 0 15px 15px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: hsl(0, 0%, 17%);
+}
+
+button img {
+  width: 12px;
+}
